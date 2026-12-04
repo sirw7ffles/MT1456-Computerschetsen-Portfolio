@@ -21,4 +21,4 @@ Engineering portfolio for the TU Delft course MT1456: ship and crane modelling i
 
 ## Use
 
-This is coursework, shared for reference only. Please do not copy or submit any part of it.
+This is all CAD work from the first quarter, shared for reference only.
