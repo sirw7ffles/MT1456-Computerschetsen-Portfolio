@@ -10,4 +10,4 @@ Written in LaTeX in Overleaf, based on a TU Delft assignment template, with figu
 Hoofdstuk 2 to 9, from first modelling exercises to the lines plan and deck crane.
 
 ---
-[⬅ Back to the main page](../README.md) · [Hoofdstuk 7 ➡](../Hoofdstuk-7/)
+[ Back to the main page](../README.md) · [Hoofdstuk 7 ](../Hoofdstuk-7/)
