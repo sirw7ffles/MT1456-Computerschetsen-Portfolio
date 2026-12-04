@@ -2,11 +2,10 @@
 
 Engineering portfolio for the TU Delft course MT1456: ship and crane modelling in Rhino. The portfolio is written in Dutch.
 
-## 📘 Main portfolio
+## Main portfolio
 
 **[Open the portfolio PDF](Portfolio/Kwaartal_1_Computerschetsen_verslag_MT1456.pdf)** · [About the portfolio](Portfolio/)
 
-## 📂 Chapters
 
 | Chapter | Topic | Files |
 |---|---|---|
